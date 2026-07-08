@@ -1,4 +1,4 @@
-FILE ?= md0/mega.cpp
+FILE ?= main.cpp
 
 all: run
 
