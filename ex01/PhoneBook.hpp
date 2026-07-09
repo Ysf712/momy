@@ -2,15 +2,16 @@
 
 # define PHONEBOOK_HPP
 
-#include <vector>
+#include <deque>
 
 #include "Contact.hpp"
 
 class Phonebook{
 private:
-    std::vector<Contact> contacts;
+    std::deque<Contact> contacts;
 
 public:
+    Phonebook() {}
     void addContact();
 
 };

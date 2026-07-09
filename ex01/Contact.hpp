@@ -13,7 +13,6 @@ private:
 	std::string nickname;
 	std::string phone_number;
 	std::string darkest_secret;
-    int index;
 
 public:
 	Contact(

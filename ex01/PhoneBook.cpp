@@ -19,6 +19,11 @@ void Phonebook::addContact()
 	std::cout << std::endl << "	- phone_number: ";
 	std::cin >> phone_number;
 
+
+	if (contacts.size() >= 8)
+		contacts.pop_front();
+
+
 	Contact contact(
 		first_name,
 		last_name,
