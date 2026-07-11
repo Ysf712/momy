@@ -4,6 +4,7 @@
 
 #include <string>
 #include <iostream>
+#include <iomanip>
 
 
 class Contact{
@@ -27,7 +28,7 @@ public:
     std::string getLastName()  const;
     std::string getNickname()  const;
 
-    void displayFull() const;
+    void displaySummary(int index) const;
 };
 
 #endif

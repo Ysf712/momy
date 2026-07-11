@@ -11,9 +11,10 @@ private:
     std::deque<Contact> contacts;
 
 public:
-    Phonebook() {}
     void addContact();
+    void searchContacts();
 
+    void displayTable();
 };
 
 

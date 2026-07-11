@@ -40,6 +40,8 @@ int main()
 			return (std::cout << "exiting!\n", 0);
 		else if (command == "add")
 			phonebook.addContact();
+		else if (command == "search")
+			phonebook.searchContacts();
 		else
 			std::cout << "Command " << command << " not found" << std::endl;
 	}

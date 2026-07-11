@@ -34,5 +34,22 @@ void Phonebook::addContact()
 
 	contacts.push_back(contact);
 
-	contact.displayFull();
+}
+
+
+
+void Phonebook::displayTable()
+{
+	std::cout << "     Index|First name| Last name|  Nickname" << std::endl;
+	std::cout << "----------+----------+----------+----------" << std::endl;
+	for (long unsigned int i = 0; i != contacts.size(); i++)
+	{
+		contacts[i].displaySummary(i);
+	}
+}
+
+
+void Phonebook::searchContacts(){
+	displayTable();
+	// TODO : next will prompt user wich column u nees and w ll print it back
 }

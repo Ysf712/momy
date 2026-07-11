@@ -21,11 +21,17 @@ std::string Contact::getFirstName() const { return first_name; }
 std::string Contact::getLastName()  const { return last_name; }
 std::string Contact::getNickname()  const { return nickname; }
 
-void Contact::displayFull() const
+std::string turncate(const std::string &str)
 {
-    std::cout << "First name    : " << first_name     << std::endl;
-    std::cout << "Last name     : " << last_name      << std::endl;
-    std::cout << "Nickname      : " << nickname      << std::endl;
-    std::cout << "Phone number  : " << phone_number   << std::endl;
-    std::cout << "Darkest secret: " << darkest_secret << std::endl;
+    if (str.size() <= 10)
+        return str;
+    return str.substr(0, 8) + "..";
+}
+
+void Contact::displaySummary(int index) const
+{
+    std::cout << std::setw(10) << index << "|"
+                << std::setw(10) << turncate(first_name) << "|"
+                << std::setw(10) << turncate(last_name) << "|"
+                << std::setw(10) << turncate(nickname) << "|" << std::endl;
 }
